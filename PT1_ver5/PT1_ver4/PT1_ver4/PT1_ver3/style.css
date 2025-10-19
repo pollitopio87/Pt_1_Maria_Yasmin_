@@ -1,0 +1,55 @@
+header.bg-dark text-white text-center py-5 {
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  /* color: white; */
+  position: relative;
+}
+
+header {
+    background: url('images/fondo.jpg') no-repeat center center/cover;
+    color: white;  /* Asegúrate de que el texto siga siendo legible */
+}
+
+header.bg-dark::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  /* background-color: rgba(0, 0, 0, 0.5); */
+  z-index: 0;
+    background-image: url('/images/fondo.jpg');
+
+}
+
+header.bg-dark .container {
+  position: relative;
+  z-index: 1;
+}
+
+.bg-white p-4 rounded{
+  background-color: red;
+}
+
+#formulari{
+      background: url('images/fondo\ form.jpg') no-repeat center center/cover;
+
+}
+
+
+.card-link {
+  display: block;             /* toda la tarjeta es clicable */
+  text-decoration: none;      /* quita subrayado */
+  color: inherit;             /* mantiene colores del texto */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  color: #00BFFF;
+}
+
+.card-link:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  cursor:  pointer;
+  color: white;
+  background-color: #00BFFF;
+}
+

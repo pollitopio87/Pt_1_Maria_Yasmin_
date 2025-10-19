@@ -1,0 +1,11 @@
+
+.custom-link {
+  color: black;           /* Make text black */
+  text-decoration: none;  /* Remove underline */
+  transition: color 0.3s; /* Smooth hover transition */
+}
+
+.custom-link:hover {
+  color: #007bff;         /* Change color on hover (Bootstrap blue) */
+  text-decoration: underline; /* Optional: underline on hover */
+}
